@@ -1,5 +1,16 @@
 # Upsun CLI action
 
+> [!WARNING]
+> This action is no longer maintained, and the repository is archived. Use [upsun/setup-cli](https://github.com/upsun/setup-cli) instead: it installs the CLI, and you run CLI commands in `run` steps, with the API token in the `env` of the steps that need it:
+>
+> ```yaml
+> - uses: upsun/setup-cli@v1
+> - env:
+>     UPSUN_CLI_TOKEN: ${{ secrets.UPSUN_CLI_TOKEN }}
+>     PROJECT_ID: ${{ vars.PROJECT_ID }}
+>   run: upsun environment:list --project "$PROJECT_ID"
+> ```
+
 This action install CLI and interact with upsun project, so your workflow can access it.
 
 # What's new
